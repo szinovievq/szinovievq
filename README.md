@@ -50,7 +50,7 @@ I prefer learning by building projects and breaking down how real-world systems 
 ## Languages
 <ul>
   <li><img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f7-1f1fa.svg" width="22" align="absmiddle"> Russian — Native</li>
-  <li><img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e7.svg" width="22" align="absmiddle"> English — B1  (Intermediate)</li>
+  <li><img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e7.svg" width="22" align="absmiddle"> English — B2 ( Upper-Intermediate)</li>
 </ul>
 
 ## What I Do
