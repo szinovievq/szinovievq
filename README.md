@@ -76,8 +76,8 @@ I prefer learning by building projects and breaking down how real-world systems 
 
 ### My Stats :
 <p align="center">
-  <img src="https://demolab.com" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=szinovievq&layout=compact&theme=vision-friendly-dark&langs_count=8" height="160"/>
+  <img src="https://streak-stats.demolab.com?user=szinovievq&theme=transparent" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=szinovievq&layout=compact&theme=vision-friendly-dark" height="160"/>
 </p>
 
 
